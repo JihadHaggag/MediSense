@@ -41,7 +41,7 @@ Load Cell and MPU6050 → ESP32 → MQTT Broker → Node-RED Dashboard
 The project was implemented and tested using the Wokwi online simulator.
 
 ## Wokwi Project
-[Open Smart Hospital Bed Monitoring Simulation]([ADD_WOKWI_LINK_HERE](https://wokwi.com/projects/481730805222754305))
+[Open Smart Hospital Bed Monitoring Simulation](https://wokwi.com/projects/481730805222754305)
 
 ## Note
 This is an educational prototype. Weight, movement, and tilt readings are intended for simulation and demonstration purposes and are not validated for clinical monitoring or patient safety decisions.
