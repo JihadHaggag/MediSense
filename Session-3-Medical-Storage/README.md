@@ -47,7 +47,7 @@ DS18B20 and Door Control Components → ESP32 → MQTT Broker → Node-RED Dashb
 The project was implemented and tested using the Wokwi online simulator.
 
 ## Wokwi Project
-[Open Medical Storage Monitoring Simulation]([ADD_WOKWI_LINK_HERE](https://wokwi.com/projects/481803144218346497))
+[Open Medical Storage Monitoring Simulation](https://wokwi.com/projects/481803144218346497)
 
 ## Note
 This is an educational prototype. The configured temperature thresholds are for simulation purposes only and must not be used as actual medical storage guidelines.
