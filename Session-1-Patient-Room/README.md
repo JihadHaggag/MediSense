@@ -1,4 +1,4 @@
- # Session 1 – Patient Room Monitoring
+# Session 1 – Patient Room Monitoring
 
 ## Overview
 This session focuses on monitoring the environmental conditions inside a hospital patient room using an ESP32 microcontroller and multiple sensors.
@@ -44,7 +44,7 @@ Sensors → ESP32 → MQTT Broker → Node-RED Dashboard
 The project was implemented and tested using the Wokwi online simulator.
 
 ## Wokwi Project
-[https://wokwi.com/projects/481579367457520641]
+[Open Patient Room Monitoring Simulation](https://wokwi.com/projects/481579367457520641)
 
 ## Note
-This session is an educational prototype. Sensor readings and alarm thresholds are intended for simulation and demonstration purposes, not clinical or safety-critical use.
+This session is an educational prototype. Sensor readings and alarm thresholds are intended for simulation and demonstration purposes, not clinical or safety-critical use. 
